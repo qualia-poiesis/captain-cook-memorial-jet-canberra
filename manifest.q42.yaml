@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/captain-cook-memorial-jet-canberra-pbr.10d"
   gtop_q42: "dist/captain-cook-memorial-jet-canberra-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:0077d344f0bc5ee8556d6f67ab9ea8e16b932a21f8b2850e902fd927fa1a96c4"
+  pre_upgrade_sha256: "0077d344f0bc5ee8556d6f67ab9ea8e16b932a21f8b2850e902fd927fa1a96c4"
