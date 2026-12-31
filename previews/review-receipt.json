@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 174144,
-    "path": "\\\\?\\C:\\github\\poiesis\\captain-cook-memorial-jet-canberra\\dist\\captain-cook-memorial-jet-canberra.10d",
+    "path": "\\/?/<workspace>/poiesis/captain-cook-memorial-jet-canberra/dist/captain-cook-memorial-jet-canberra.10d",
     "sha256": "6dc9b53a967a04a44ba7547113b4fd42a2184d2fe7137f92104302fdc4f1572a"
   },
   "textures": {
