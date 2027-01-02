@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
+      187.40870666503906,
       140.27999877929688,
-      183.75
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.01589583232998848,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 759.6202392578125,
+    "camera_distance": 773.7332763671875,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      70.13999938964844,
+      70.13204956054688,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 759.6202392578125,
+    "requested_camera_distance": 773.7332763671875,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 10160,
-    "vertex_count": 5180,
+    "triangle_count": 53264,
+    "vertex_count": 26732,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 174144,
-    "path": "\\/?/<workspace>/poiesis/captain-cook-memorial-jet-canberra/dist/captain-cook-memorial-jet-canberra.10d",
-    "sha256": "6dc9b53a967a04a44ba7547113b4fd42a2184d2fe7137f92104302fdc4f1572a"
+    "bytes": 740096,
+    "path": "\\\\?\\C:\\github\\poiesis\\captain-cook-memorial-jet-canberra\\dist\\captain-cook-memorial-jet-canberra.10d",
+    "sha256": "52582a6a348ad65fe92e89c588031084801009a78cc9388691fa8a2c603da281"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/captain-cook-memorial-jet-canberra.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\captain-cook-memorial-jet-canberra\\dist\\captain-cook-memorial-jet-canberra.hmc",
+    "hmc_sha256": "d83d386fdd999c2ee121ed51bf4c50102f52fb50038542682639784487df8ad8",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 187406,
-      "camera_distance_applied": 759.6202392578125,
-      "camera_distance_requested": 759.6202392578125,
+      "bytes": 676216,
+      "camera_distance_applied": 773.7332763671875,
+      "camera_distance_requested": 773.7332763671875,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        70.13999938964844,
+        70.13204956054688,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "2a16e181ae486fd809f7ff66f1fc48985faec3bc28de30a62467628b2df51bde",
-      "width": 2048
+      "height": 768,
+      "sha256": "25cf47f4f64fb217987cd840509088e1d9faf40b4949a2027558b4515d9c782d",
+      "width": 768
     },
     {
-      "bytes": 126433,
-      "camera_distance_applied": 759.6202392578125,
-      "camera_distance_requested": 759.6202392578125,
+      "bytes": 669772,
+      "camera_distance_applied": 773.7332763671875,
+      "camera_distance_requested": 773.7332763671875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        70.13999938964844,
+        70.13204956054688,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "095d862220bf1703b62e029ce920753991fb746c9728e19b876d8316c7b7de33",
-      "width": 2048
+      "height": 768,
+      "sha256": "26a7c2a731e28da53ea7c11f1a5caaf44822d51e4d0e77400a84b9e3b6bd0c2a",
+      "width": 768
     },
     {
-      "bytes": 132082,
-      "camera_distance_applied": 759.6202392578125,
-      "camera_distance_requested": 759.6202392578125,
+      "bytes": 670388,
+      "camera_distance_applied": 773.7332763671875,
+      "camera_distance_requested": 773.7332763671875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        70.13999938964844,
+        70.13204956054688,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "f5c4fe68dc082085fbbed8da817090ff294a720dd67d9733e389e36bde081680",
-      "width": 2048
+      "height": 768,
+      "sha256": "e2300a97faef0a36b6a23d4bbec925d87cd797752dc61b7f18ee97df18d0535f",
+      "width": 768
     }
   ]
 }
