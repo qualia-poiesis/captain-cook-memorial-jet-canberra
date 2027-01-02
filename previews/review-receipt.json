@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 740096,
-    "path": "\\\\?\\C:\\github\\poiesis\\captain-cook-memorial-jet-canberra\\dist\\captain-cook-memorial-jet-canberra.10d",
+    "path": "captain-cook-memorial-jet-canberra/dist/captain-cook-memorial-jet-canberra.10d",
     "sha256": "52582a6a348ad65fe92e89c588031084801009a78cc9388691fa8a2c603da281"
   },
   "textures": {
     "asset_key": "outputs/captain-cook-memorial-jet-canberra.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\captain-cook-memorial-jet-canberra\\dist\\captain-cook-memorial-jet-canberra.hmc",
+    "hmc_path": "captain-cook-memorial-jet-canberra/dist/captain-cook-memorial-jet-canberra.hmc",
     "hmc_sha256": "d83d386fdd999c2ee121ed51bf4c50102f52fb50038542682639784487df8ad8",
     "requested": 0,
     "resident": 0
